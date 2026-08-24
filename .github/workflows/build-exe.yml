@@ -32,7 +32,7 @@ jobs:
 
       - name: Build standalone EXE (no console, tray icon, auto-opens browser)
         run: >
-          pyinstaller --noconfirm --onefile --windowed
+          pyinstaller --noconfirm --onefile --windowed --noupx
           --name PathologyReagentTracker
           --collect-all reportlab
           --collect-all openpyxl

@@ -10,6 +10,18 @@ account-based access with admin/user roles.
 2. Download `PathologyReagentTracker.exe`.
 3. Double-click it.
 
+### "Windows protected your PC" warning
+
+The first time you run it, Windows SmartScreen may show a blue
+**"Windows protected your PC"** screen. This just means the app is new and
+unsigned (a real code-signing certificate costs money) — it is **not** a
+virus detection. To continue:
+
+1. Click **More info**.
+2. Click **Run anyway**.
+
+This only appears once per version, on each machine.
+
 That's it — no Python, no setup. The app starts a local server in the
 background (you'll see a tray icon near the clock) and opens your browser
 to the app automatically. Right-click the tray icon to reopen the app or
