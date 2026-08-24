@@ -1,0 +1,6 @@
+flask
+pandas
+reportlab
+openpyxl
+pystray
+Pillow
